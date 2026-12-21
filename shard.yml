@@ -1,0 +1,10 @@
+name: ara3578
+version: 0.1.0
+authors:
+  - allyxzs
+description: "RAW & Editing Workflow Print Planner — plans printing RAW files: megapixels needed, paper area, long-edge pixels and aspect ratio (ARA 3578, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3578:
+    main: src/main.cr
